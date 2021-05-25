@@ -10,7 +10,6 @@
 | updated_at | timestamp | --- | yes |
 
 ### Labels
-
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- |
 | location | string | where the label is based | no |
