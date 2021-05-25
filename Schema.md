@@ -20,6 +20,14 @@
 | created_at | timestamp | --- | yes | 
 | updated_at | timestamp | --- | yes |
 
+### Artists 
+| Column Name | Data Type | Details | index? |
+| --- | --- | --- | --- |
+| title | string | name of artist | yes |
+| location | string | where artist is based | no | 
+| label_id | integer | label artist is signed to | yes |
+| album_id | integer | album released by artist | yes |
+
 ### Albums
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
@@ -55,9 +63,17 @@
 | track_id | integer | foreign key for tracks purchased by a user | yes | 
 | created_at | timestamp | --- | yes | 
 | updated_at | timestamp | --- | yes |
+
+### Artist/User Follows 
+| Column Name | Data Type | Details | yes |
+| --- | --- | --- | --- |
+| artist_id | integer | the label a user follows | 
+| user_id | integer | user that follows a given label | 
+| created_at | timestamp | --- | yes | 
+| updated_at | timestamp | --- | yes |
  
 ### Carts 
-| Column Name | Data Type | --- | yes | 
+| Column Name | Data Type | Details | yes | 
 | --- | --- | --- | --- |
 | user_id | integer | user cart belongs to | yes |
 | album_id | integer | album in the user's cart | yes |
