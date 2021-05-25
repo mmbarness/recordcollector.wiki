@@ -55,5 +55,13 @@
 | track_id | integer | foreign key for tracks purchased by a user | yes | 
 | created_at | timestamp | --- | yes | 
 | updated_at | timestamp | --- | yes |
-
+ 
+### Carts 
+| Column Name | Data Type | --- | yes | 
+| --- | --- | --- | --- |
+| user_id | integer | user cart belongs to | yes |
+| album_id | integer | album in the user's cart | yes |
+| track_id | integer | track in the user's cart | yes | 
+| created_at | timestamp | --- | yes | 
+| updated_at | timestamp | --- | yes |
 
