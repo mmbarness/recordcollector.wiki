@@ -20,4 +20,40 @@
 | created_at | timestamp | --- | yes | 
 | updated_at | timestamp | --- | yes |
 
+### Albums
+| Column Name | Data Type | Details | index? |
+| --- | --- | --- | --- |
+| title | string | name of the album | no |
+| description | string | album description, supplied by artist/label | no |
+| credits | string | album credits | no |
+| artist_id | integer | foreign key for artist that released the album | yes |
+| album_id | integer | foreign key for tracks that are on the album | yes | 
+| user_id | integer | foreign key for tracking users that have purchased the album | yes | 
+| tag_id | integer | foreign key for tags attached to the record by the artist/label | yes | 
+| created_at | timestamp | --- | yes | 
+| updated_at | timestamp | --- | yes |
+
+### Tracks
+| Column Name | Data Type | Details | index? |
+| --- | --- | --- | --- |
+| title | string | name of the track | no |
+| artist_id | integer | foreign key for artist that released the track | yes |
+| album_id | integer | foreign key for album track belongs to | yes | 
+| user_id | integer | foreign key for tracking users that have purchased the album | yes | 
+| tag_id | integer | foreign key for tags attached to the track by the artist/label, maybe also implicitly by album association | yes | 
+| created_at | timestamp | --- | yes | 
+| updated_at | timestamp | --- | yes |
+
+### Users 
+| Column Name | Data Type | Details | index? |
+| --- | --- | --- | --- |
+| username | string | --- | yes |
+| email | string | --- | yes |
+| password_digest | string | --- | no? |
+| session_token | string | --- | no? |
+| album_id | integer | foreign key for albums purchased by a user | yes |
+| track_id | integer | foreign key for tracks purchased by a user | yes | 
+| created_at | timestamp | --- | yes | 
+| updated_at | timestamp | --- | yes |
+
 
