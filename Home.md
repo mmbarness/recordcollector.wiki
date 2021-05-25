@@ -11,7 +11,7 @@
 
 ### Labels
 | Column Name | Data Type | Details | index? |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | location | string | where the label is based | no |
 | url | string | website url | no |
 | artist_id | integer | foreign key for artists on a label | yes |
