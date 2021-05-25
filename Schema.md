@@ -34,7 +34,7 @@
 | description | string | album description, supplied by artist/label | no |
 | credits | string | album credits | no |
 | artist_id | integer | foreign key for artist that released the album | yes |
-| album_id | integer | foreign key for tracks that are on the album | yes | 
+| track_id | integer | foreign key for tracks that are on the album | yes | 
 | user_id | integer | foreign key for tracking users that have purchased the album | yes | 
 | tag_id | integer | foreign key for tags attached to the record by the artist/label | yes | 
 | created_at | timestamp | --- | yes | 
