@@ -46,7 +46,7 @@
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
 | `title` | string | name of the track | no |
-| 'track_number' | integer | position of track w/r/t the album | no |
+| `track_number` | integer | position of track w/r/t the album | no |
 | `artist_id` | integer | foreign key for artist that released the track | yes |
 | `album_id` | integer | foreign key for album track belongs to | yes | 
 | `user_id` | integer | foreign key for tracking users that have purchased the album | yes | 
