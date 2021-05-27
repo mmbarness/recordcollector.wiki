@@ -1,3 +1,5 @@
+RecordCollector is a bandcamp clone that facilitates direct exchange between a musician and their fans, also injected with a low-key social dimension in the form of user ability to follow the artists they like.  
+
 1. hosting on heroku
 2. Account creation
    * User sign up/sign in/sign out functionality 
