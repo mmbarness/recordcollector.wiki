@@ -9,6 +9,7 @@
 |      -        | DELETE|/api/users/:id(.:format)     | /api/users#destroy {:format=>:json} | account deletion | 
 
 ###Session(login)
+| ----          | ---   | -----                       |  ---                               | ---   |
 |new_session    | GET   |/api/session/new(.:format)   | sessions#new | -- |
 |    session    | DELETE|/api/session(.:format)       | sessions#destroy | -- |
 |      -        | POST  |/api/session(.:format)       | sessions#create | -- |
