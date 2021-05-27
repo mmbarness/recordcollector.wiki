@@ -1,5 +1,6 @@
 ###Users 
 |    Prefix     |  Verb | URI Pattern                 | Controller #action                 | Notes |
+| ----          | ---   | -----                       |  ---                               | ---   |
 |api_users      | POST  |/api/users(.:format)         | /api/users#create {:format=>:json} | user sign-up post request |                  
 |api_new_user   | GET   |/api/users/new(.:format)     | /api/users#new {:format=>:json} | user sign-up page | 
 |api_edit_user  | GET   |/api/users/:id/edit(.:format)| /api/users#edit {:format=>:json} | edit account info http request? | 
