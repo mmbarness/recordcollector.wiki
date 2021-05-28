@@ -1,7 +1,7 @@
 # ## ### Documentation
 ## Schema
 
-### Users 
+### `Users` 
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
 | `id` | integer | not null, primary key | no | 
@@ -16,7 +16,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-### Artists 
+### `Artists` 
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
 | `id` | integer | not null, primary key | no | 
@@ -30,7 +30,7 @@
 * `album_id` references `albums`
 * index on `album_id, unique: true`
 
-### Albums
+### `Albums`
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
 | `title` | string | name of the album | no |
@@ -44,7 +44,7 @@
 | `created_at` | timestamp | --- | yes | 
 | `updated_at` | timestamp | --- | yes |
 
-### Tracks
+### `Tracks`
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
 | `title` | string | name of the track | no |
@@ -56,7 +56,7 @@
 | `created_at` | timestamp | --- | yes | 
 | `updated_at` | timestamp | --- | yes |
 
-### Tags
+### `Tags`
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- | 
 | `title` | string | --- | no |
@@ -67,7 +67,7 @@
 * index on `artist_id, unique: true`
 * index on `track_id, unique: true`
 
-### Labels
+### `Labels`
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
 | `name` | string | name of label | yes? |
@@ -78,7 +78,7 @@
 | `created_at` | timestamp | --- | yes | 
 | `updated_at` | timestamp | --- | yes |
 
-### Artist/User Follows 
+### `Artist/User Follows` 
 | Column Name | Data Type | Details | yes |
 | --- | --- | --- | --- |
 | `artist_id` | integer | the label a user follows | 
@@ -86,7 +86,7 @@
 | `created_at` | timestamp | --- | yes | 
 | `updated_at` | timestamp | --- | yes |
  
-### Carts 
+### `Carts` 
 | Column Name | Data Type | Details | yes | 
 | --- | --- | --- | --- |
 | `user_id` | integer | user cart belongs to | yes |
