@@ -6,8 +6,8 @@
 | `title` | string | --- | no |
 | `artist_id` | integer | not null, foreign key for artists attached to a given tag, unique | yes |
 | `track_id` | integer | not null, foreign key for tracks attached to a given tag, unique | yes | 
-| `created_at` | timestamp | not null | yes | 
-| `updated_at` | timestamp | not null | yes |
+| `created_at` | timestamp | not null | no | 
+| `updated_at` | timestamp | not null | no |
 * index on `artist_id, unique: true`
 * index on `track_id, unique: true`
 
