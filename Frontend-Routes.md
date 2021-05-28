@@ -8,9 +8,9 @@
 * `/users/:userId`
   *`ProfileComponent`
   *`PurchasedAlbumsIndex`
-       *PurchasedAlbumIndexItem -this would be a redirect link to an album show page
+       * PurchasedAlbumIndexItem -this would be a redirect link to an album show page
   *`FollowedArtistsIndex` 
-       *FollowedArtistIndexItem - this would be a redirect link to an artist show page 
+       * FollowedArtistIndexItem - this would be a redirect link to an artist show page 
 * `/artists/:artistId` - we havent ever routed things like this, but could it just be `/artists/:artistName`? Seems more typical 
    *`ArtistShowPageComponent`
    *`AlbumsIndex`
