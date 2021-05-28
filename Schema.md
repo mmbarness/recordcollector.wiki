@@ -123,8 +123,8 @@
 | `user_id` | integer | not null, user cart belongs to | yes |
 | `album_id` | integer | album in the user's cart, unique | yes |
 | `track_id` | integer | track in the user's cart, unique | yes | 
-| `created_at` | timestamp | --- | yes | 
-| `updated_at` | timestamp | --- | yes |
+| `created_at` | timestamp | --- | no | 
+| `updated_at` | timestamp | --- | no |
 * index on `user_id`
 * `user_id` references `users`
 * index on `album_id`
