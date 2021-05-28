@@ -4,18 +4,18 @@ RecordCollector is a bandcamp clone that facilitates direct exchange between a m
 2. Account creation (06/01/21, 2 days)
    * User sign up/sign in/sign out functionality 
    * Possible to browse the site without signing in, but purchasing and following requires an account 
-3. Label Page (06/03/21, 1 Day)
-   * Displays/links records released by the label - homepage for label
-   * Diplays/links artists signed to label - separate page 
-   * Follow functionality between label and user 
-4. Artist Page (06/04/21, 1 Day)
+3. Artist Page (06/04/21, 1 Day)
    * Displays/links an artist's releases 
    * Follow functionality between artist and user
-5. Album Page (06/07/21, 1 Day)
+4. Album Page (06/07/21, 1 Day)
    * Displays tracks on the album
    * Displays album artwork 
    * Purchase link that triggers a modal pop with name your price form field and "Add to cart" button
    * Grid that displays users who have already purchased the album 
+5. Label Page (06/03/21, 1 Day)
+   * Displays/links records released by the label - homepage for label
+   * Diplays/links artists signed to label - separate page 
+   * Follow functionality between label and user 
 6. Search Bar with genre dropdown (06/08/21, 1 Day)
    * Top of every web page 
    * Able to search and see relevant results from artist, album, track, label db's. and maybe users? 
