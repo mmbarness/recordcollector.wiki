@@ -4,22 +4,31 @@
 ### Users 
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
-| `username` | string | --- | yes |
-| `email` | string | --- | yes |
-| `password_digest` | string | --- | no? |
-| `session_token` | string | --- | no? |
-| `album_id` | integer | foreign key for albums purchased by a user | yes |
-| `track_id` | integer | foreign key for tracks purchased by a user | yes | 
-| `created_at` | timestamp | --- | yes | 
-| `updated_at` | timestamp | --- | yes |
+| `id` | integer | not null, primary key | no | 
+| `username` | string | not null, unique | yes |
+| `email` | string | not null, unique | yes |
+| `password_digest` | string | not null | no? |
+| `session_token` | string | not null, unique | no? |
+| `album_id` | integer | not null, foreign key for albums purchased by a user, unique | yes |
+| `track_id` | integer | not null, foreign key for tracks purchased by a user | yes | 
+| `created_at` | timestamp | not null | no | 
+| `updated_at` | timestamp | not null | no |
+* index on `username, unique: true`
+* index on `session_token, unique: true`
 
 ### Artists 
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
-| `title` | string | name of artist | yes |
-| `location` | string | where artist is based | no | 
+| `id` | integer | not null, primary key | no | 
+| `title` | string | not null, name of artist, unique | yes |
+| `location` | string | not null, where artist is based | no | 
 | `label_id` | integer | label artist is signed to | yes |
 | `album_id` | integer | album released by artist | yes |
+* index on `title, unique: true`
+* `label_id` references `labels`
+* index on `label_id, unique: true`
+* `album_id` references `albums`
+* index on `album_id, unique: true`
 
 ### Albums
 | Column Name | Data Type | Details | index? |
