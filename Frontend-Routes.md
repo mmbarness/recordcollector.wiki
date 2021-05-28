@@ -7,7 +7,7 @@
 -- in the bluebird frontend routes, `/login` and `/signup` route to the same component, `SessionForm`- don't understand why
 * `/users/:userId`
   * `ProfileComponent`
-  *` PurchasedAlbumsIndex`
+  * `PurchasedAlbumsIndex`
        * `PurchasedAlbumIndexItem` -this would be a redirect link to an album show page
   * `FollowedArtistsIndex` 
        * `FollowedArtistIndexItem` - this would be a redirect link to an artist show page 
