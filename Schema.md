@@ -1,24 +1,15 @@
 # ## ### Documentation
 ## Schema
-### Tags
-| Column Name | Data Type | Details | index? |
-| --- | --- | --- | --- | 
-| `title` | string | --- | no |
-| `artist_id` | integer | not null, foreign key for artists attached to a given tag, unique | yes |
-| `track_id` | integer | not null, foreign key for tracks attached to a given tag, unique | yes | 
-| `created_at` | timestamp | not null | no | 
-| `updated_at` | timestamp | not null | no |
-* index on `artist_id, unique: true`
-* index on `track_id, unique: true`
 
-### Labels
+### Users 
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
-| `name` | string | name of label | yes? |
-| `location` | string | where the label is based | no |
-| `url` | string | website url | no |
-| `artist_id` | integer | foreign key for artists on a label | yes |
-| `album_id` | integer | foreign key for albums released by the label | yes | 
+| `username` | string | --- | yes |
+| `email` | string | --- | yes |
+| `password_digest` | string | --- | no? |
+| `session_token` | string | --- | no? |
+| `album_id` | integer | foreign key for albums purchased by a user | yes |
+| `track_id` | integer | foreign key for tracks purchased by a user | yes | 
 | `created_at` | timestamp | --- | yes | 
 | `updated_at` | timestamp | --- | yes |
 
@@ -56,15 +47,25 @@
 | `created_at` | timestamp | --- | yes | 
 | `updated_at` | timestamp | --- | yes |
 
-### Users 
+### Tags
+| Column Name | Data Type | Details | index? |
+| --- | --- | --- | --- | 
+| `title` | string | --- | no |
+| `artist_id` | integer | not null, foreign key for artists attached to a given tag, unique | yes |
+| `track_id` | integer | not null, foreign key for tracks attached to a given tag, unique | yes | 
+| `created_at` | timestamp | not null | no | 
+| `updated_at` | timestamp | not null | no |
+* index on `artist_id, unique: true`
+* index on `track_id, unique: true`
+
+### Labels
 | Column Name | Data Type | Details | index? |
 | --- | --- | --- | --- |
-| `username` | string | --- | yes |
-| `email` | string | --- | yes |
-| `password_digest` | string | --- | no? |
-| `session_token` | string | --- | no? |
-| `album_id` | integer | foreign key for albums purchased by a user | yes |
-| `track_id` | integer | foreign key for tracks purchased by a user | yes | 
+| `name` | string | name of label | yes? |
+| `location` | string | where the label is based | no |
+| `url` | string | website url | no |
+| `artist_id` | integer | foreign key for artists on a label | yes |
+| `album_id` | integer | foreign key for albums released by the label | yes | 
 | `created_at` | timestamp | --- | yes | 
 | `updated_at` | timestamp | --- | yes |
 
