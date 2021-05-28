@@ -7,14 +7,15 @@
 | `id` | integer | not null, primary key | no | 
 | `username` | string | not null, unique | yes |
 | `email` | string | not null, unique | yes |
-| `password_digest` | string | not null | no? |
-| `session_token` | string | not null, unique | no? |
+| `password_digest` | string | not null | no |
+| `session_token` | string | not null, unique | yes |
 | `album_id` | integer | not null, foreign key for albums purchased by a user, unique | yes |
-| `track_id` | integer | not null, foreign key for tracks purchased by a user | yes | 
 | `created_at` | timestamp | not null | no | 
 | `updated_at` | timestamp | not null | no |
 * index on `username, unique: true`
+* index on `email`, unique: true`
 * index on `session_token, unique: true`
+* `album_id` references `albums`
 
 ### `Artists` 
 | Column Name | Data Type | Details | index? |
