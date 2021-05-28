@@ -107,18 +107,30 @@
 | Column Name | Data Type | Details | yes |
 | --- | --- | --- | --- |
 | `id` | integer | not null, primary key | yes | 
-| `artist_id` | integer | the label a user follows | 
-| `user_id` | integer | user that follows a given label | 
+| `artist_id` | integer | not null, the label a user follows | 
+| `user_id` | integer | not null, user that follows a given label | 
 | `created_at` | timestamp | --- | yes | 
 | `updated_at` | timestamp | --- | yes |
+* index on `artist_id`
+* `artist_id` references `artists`
+* index on `user_id`
+* `user_id` references `users`
  
 ### `Carts` 
 | Column Name | Data Type | Details | yes | 
 | --- | --- | --- | --- |
 | `id` | integer | not null, primary key | yes | 
-| `user_id` | integer | user cart belongs to | yes |
-| `album_id` | integer | album in the user's cart | yes |
-| `track_id` | integer | track in the user's cart | yes | 
+| `user_id` | integer | not null, user cart belongs to | yes |
+| `album_id` | integer | album in the user's cart, unique | yes |
+| `track_id` | integer | track in the user's cart, unique | yes | 
 | `created_at` | timestamp | --- | yes | 
 | `updated_at` | timestamp | --- | yes |
+* index on `user_id`
+* `user_id` references `users`
+* index on `album_id`
+* `album_id` references `albums`
+* index on `track_id`
+* `track_id` references `tracks`
+
+
 
