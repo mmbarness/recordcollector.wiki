@@ -3,7 +3,7 @@
 * `/login`
   * `SessionForm`
 * `/signup`
-  * `UserForm` - in the bluebird frontend routes, `/login` and `/signup` route to the same component, `SessionForm`- don't understand why
+  * `UserForm` - in the bluebird frontend routes, `/login` and `/signup` route to the same component, `SessionForm`- don't understand why - edit: actually I think I do now- depending on the route, `SessionForm` will facilitate either login or signup?
 * `/users/:userId`
   * `ProfileComponent`
   * `PurchasedAlbumsIndex`
