@@ -5,11 +5,9 @@
 * `POST /api/session/` log in 
 * `DELETE api/session/` log out 
 
-### Tags
-|    Prefix     |  Verb | URI Pattern                 | Controller #action| Notes |
-| ----          | ---   | -----                       |  ---         | --- |
-|api_tags       | POST  |/api/tags(.:format)          | /api/tags#create {:format=>:json} | add a new tag | 
-|api_tag        | GET   |/api/tags/:id(.:format)      | /api/tags#show {:format=>:json} | tag page w/ links to artists |
+### `tags`
+* `POST /api/tags` add a new tag to db
+* `GET /api/tags/:id` get a tag from the db
 
 ### Labels
 |    Prefix     |  Verb | URI Pattern                 | Controller #action| Notes |
