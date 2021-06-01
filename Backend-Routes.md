@@ -1,5 +1,9 @@
+## HTML
+* `GET /` `StaticPagesController#root`
+
 ### `users` 
 * `POST /api/users/` - user sign-up post request
+* `GET /api/users/:id` - get user info
 
 ### `session(login)`
 * `POST /api/session/` log in 
@@ -9,41 +13,25 @@
 * `POST /api/tags` add a new tag to db
 * `GET /api/tags/:id` get a tag from the db
 
-### Labels
-|    Prefix     |  Verb | URI Pattern                 | Controller #action| Notes |
-| ----          | ---   | -----                       |  ---         | --- |
-|api_labels     | POST   |/api/labels(.:format)        |  /api/labels#create {:format=>:json} | add a label |  
-|api_new_label  | GET    |/api/labels/new(.:format)    |  /api/labels#new {:format=>:json} | new label form page | 
-|api_label      | GET    |/api/labels/:id(.:format)    |  /api/labels#show {:format=>:json} | label show page | 
-| -             | DELETE |/api/labels/:id(.:format)    |  /api/labels#destroy {:format=>:json} | delete label | 
+### `labels`
+* `POST /api/labels/` add a new label to db
+* `GET /api/labels/:id` returns a label from the db
+* `DELETE /api/labels/:id` deletes a label from db
 
-### Artists  
-|    Prefix     |  Verb | URI Pattern                 | Controller #action| Notes |
-| ----          | ---   | -----                       |  ---         | --- |
-|api_artists    | POST   |/api/artists(.:format)         | /api/artists#create {:format=>:json} | new artist http request | 
-|api_new_artist | GET    |/api/artists/new(.:format)     | /api/artists#new {:format=>:json} | new artist signup page | 
-|api_edit_artist| GET    |/api/artists/:id/edit(.:format)| /api/artists#edit {:format=>:json} | edit artist page |
-|api_artist     | GET    |/api/artists/:id(.:format)     | /api/artists#show {:format=>:json} | artist show page | 
-|     -         | PATCH  |/api/artists/:id(.:format)     | /api/artists#update {:format=>:json} | edit artist http request |
-|     -         | DELETE |/api/artists/:id(.:format)     | /api/artists#destroy {:format=>:json} | delete artist | 
-### Albums  
-|    Prefix     |  Verb | URI Pattern                 | Controller #action| Notes |
-| ----          | ---   | -----                       |  ---         | --- |
-|api_albums     | GET    |/api/artists/:id/albums(.:format)          | /api/artists/:id/albums#index {:format=>:json} | artist discography | 
-|      -        | POST   |/api/artists/:id/albums(.:format)          | /api/artists/:id/albums#create {:format=>:json} | new album http request | 
-|api_new_album  | GET    |/api/artists/:id/albums/new(.:format)      | /api/artists/:id/albums#new {:format=>:json} | album show page | 
-|api_edit_album | GET    |/api/artists/:id/albums/:id/edit(.:format) | /api/artists/:id/albums#edit {:format=>:json} | album edit page | 
-|api_album      | GET    |/api/artists/:id/albums/:id(.:format)|/api/artists/:id/albums#show {:format=>:json} | album show page - where the magic happens|  
-|       -        |  PATCH | /api/artists/:id/albums/:id(.:format)     |  /api/artists/:id/albums#update {:format=>:json} | edit album http request | 
-|       -        |  DELETE| /api/artists/:id/albums/:id(.:format)     |  /api/artists/:id/albums#destroy {:format=>:json} | delete album | 
+### `artists`
+* `POST api/artists/` add a new artist to db
+*  `PATCH api/artists/:id/edit` edit an artist
+* `GET api/artists/:id` return an artist from db 
+* `DELETE api/artists/:id` delete an artist from db 
 
-### Tracks 
-|    Prefix     |  Verb | URI Pattern                 | Controller #action| Notes |
-| ----          | ---   | -----                       |  ---         | --- |
-|api_tracks     | POST   |/api/artists/:id/albums/:id/tracks(.:format)  |  /api/artists/:id/albums/:id/tracks#create {:format=>:json} | new track http req |
-|api_track      | DELETE |/api/artists/:id/albums/:id/tracks/:id(.:format) |   /api/artists/:id/albums/:id/tracks#destroy {:format=>:json} | -- |
+### `albums`
+* `POST api/artists/:id/albums/` add an album to an artists discography 
+* `PATCH api/artists/:id/albums/:id` edit an album
+* `GET api/artists/:id/albums` return an artists albums   
+* `GET api/artists/:id/albums/:id` return an album
+* `DELETE api/artists/:id/albums/:id` delete an album
 
-### Root 
-|    Prefix     |  Verb | URI Pattern                 | Controller #action| Notes |
-| ----          | ---   | -----                       |  ---         | --- |
-|root  |    GET  |  /  |       --           |      static_pages#root| --|
+### `tracks`
+* `POST /api/artists/:id/albums/:id/tracks` add a track to the db
+* `DELETE /api/artists/:id/albums/:id/tracks/:id` delete a track from the db 
+
