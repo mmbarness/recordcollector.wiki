@@ -16,14 +16,14 @@ RecordCollector is a bandcamp clone that facilitates direct exchange between a m
    * Displays/links records released by the label - homepage for label
    * Diplays/links artists signed to label - separate page 
    * Follow functionality between label and user 
-6. ### Search Bar with genre dropdown (06/08/21, 1 Day)
+6. ### Check out page (06/10/21, 1 Day)
+   * ---talk to zack about what this'll look like, because on bandcamp clicking check out navigates straight to paypal---
+7. ### Search Bar with genre dropdown (06/08/21, 1 Day)
    * Top of every web page 
    * Able to search and see relevant results from artist, album, track, label db's. and maybe users? 
    * Clicking on form triggers drop down of eight-ish music genres, which're stored tags in the database 
    * Either link to show page for the tag or just list all albums with that tag, depending on how much time i have 
-7. ### Add to cart/purchase (06/09/21, 1 Day)
+8. ### Add to cart/purchase (06/09/21, 1 Day)
    * Music can be added to cart as either an album or track 
    * Once something's in the cart, users can check out 
-8. ### Check out page (06/10/21, 1 Day)
-   * ---talk to zack about what this'll look like, because on bandcamp clicking check out navigates straight to paypal---
 7. ### Production README (06/11/21, 0.5 days)
