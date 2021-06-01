@@ -12,11 +12,11 @@ RecordCollector is a bandcamp clone that facilitates direct exchange between a m
    * Displays album artwork 
    * Purchase link that triggers a modal pop with name your price form field and "Add to cart" button
    * Grid that displays users who have already purchased the album 
-5. ### Check out page (06/10/21, 1 Day)
+5.### Add to cart/purchase (06/09/21, 1 Day)
    * ---talk to zack about what this'll look like, because on bandcamp clicking check out navigates straight to paypal---
-6. ### Add to cart/purchase (06/09/21, 1 Day)
    * Music can be added to cart as either an album or track 
    * Once something's in the cart, users can check out 
+   * Functional checkout page
 7. ### Label Page (06/03/21, 1 Day)
    * Displays/links records released by the label - homepage for label
    * Diplays/links artists signed to label - separate page 
