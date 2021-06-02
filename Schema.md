@@ -24,7 +24,6 @@
 | `name` | string | not null, name of artist, unique | yes |
 | `location` | string | not null, where artist is based | no | 
 * index on `title, unique: true`
-* index on `album_id, unique: true`
 
 ### `Albums`
 | Column Name | Data Type | Details | index? |
