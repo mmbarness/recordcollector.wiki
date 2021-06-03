@@ -18,3 +18,5 @@
         * `TrackIndexItem`
    * `SupportersIndexComponent` -css grid of user prof pics who've bought the album
         * `SupporterIndexItem`
+* `/cart/:id`
+   * `CartComponent`
