@@ -72,14 +72,24 @@
 | --- | --- | --- | --- |
 | `id` | integer | not null, primary key | yes | 
 | `user_id` | integer | not null, user cart belongs to | yes |
-| `album_id` | integer | album in the user's cart, unique | yes |
+| `cart_items` | integer | item in the user's cart, unique | yes |
 | `created_at` | timestamp | --- | no | 
 | `updated_at` | timestamp | --- | no |
 * index on `user_id`
 * `user_id` references `users`
+* index on `cart_item_id`
+* `cart_item_id` references `cart items`
+
+### `Cart Items` 
+| Column Name | Data Type | Details | yes | 
+| --- | --- | --- | --- |
+| `id` | integer | not null, primary key | yes | 
+| `user_id` | integer | not null, user cart belongs to | yes |
+| `album_id` | integer | album in the user's cart, unique | yes |
+| `created_at` | timestamp | --- | no | 
+| `updated_at` | timestamp | --- | no |
+* index on `cart_id`
+* `cart_id` references `carts`
 * index on `album_id`
 * `album_id` references `albums`
-
-
-
 
