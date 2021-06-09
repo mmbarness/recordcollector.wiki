@@ -84,7 +84,7 @@
 | Column Name | Data Type | Details | yes | 
 | --- | --- | --- | --- |
 | `id` | integer | not null, primary key | yes | 
-| `user_id` | integer | not null, user cart belongs to | yes |
+| `cart_id` | integer | not null, user cart belongs to | yes |
 | `album_id` | integer | album in the user's cart, unique | yes |
 | `created_at` | timestamp | --- | no | 
 | `updated_at` | timestamp | --- | no |
