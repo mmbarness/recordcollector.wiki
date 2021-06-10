@@ -17,6 +17,7 @@ RecordCollector is a bandcamp clone that facilitates direct exchange between a m
    * Music can be added to cart as either an album or track 
    * Once something's in the cart, users can check out 
    * Functional checkout page
+###Bonus
 7. ### Label Page (06/03/21, 1 Day)
    * Displays/links records released by the label - homepage for label
    * Diplays/links artists signed to label - separate page 
