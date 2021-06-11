@@ -61,7 +61,7 @@
 | `album_id` | integer | album in the user's cart, unique | yes |
 | `created_at` | timestamp | --- | no | 
 | `updated_at` | timestamp | --- | no |
-* index on `cart_id`
+* index on `user_id`
 * `user_id` references `users`
 * index on `album_id`
 * `album_id` references `albums`
