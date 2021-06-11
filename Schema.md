@@ -72,6 +72,7 @@
 | `name` | string | not null | no | 
 | `record_type` | integer | not null | yes |
 | `record_id` | integer | not null | yes |
+| `blob_id` | integer | not null | no | 
 | `created_at` | timestamp | --- | no | 
 * index on `blob_id`
 * `blob_id` references `Active Storage Blobs`
