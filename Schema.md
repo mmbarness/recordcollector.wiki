@@ -53,43 +53,40 @@
 * index on `album_id`
 * `album_id` references `albums`
 
-### `Purchases`
-| Column Name | Data Type | Details | yes | 
-| --- | --- | --- | --- |
-| `id` | integer | not null, primary key | yes | 
-| `user_id` | integer | not null, user album belongs to | yes |
-| `album_id` | integer | album owned by user | yes |
-| `created_at` | timestamp | --- | no | 
-| `updated_at` | timestamp | --- | no |
-* index on `user_id`
-* `user_id` references `users`
-* index on `album_id`
-* `album_id` references `albums`
-
-
-### `Carts` 
-| Column Name | Data Type | Details | yes | 
+### `Cart Items` 
+| Column Name | Data Type | Details | Index? | 
 | --- | --- | --- | --- |
 | `id` | integer | not null, primary key | yes | 
 | `user_id` | integer | not null, user cart belongs to | yes |
-| `cart_items` | integer | item in the user's cart, unique | yes |
-| `created_at` | timestamp | --- | no | 
-| `updated_at` | timestamp | --- | no |
-* index on `user_id`
-* `user_id` references `users`
-* index on `cart_item_id`
-* `cart_item_id` references `cart items`
-
-### `Cart Items` 
-| Column Name | Data Type | Details | yes | 
-| --- | --- | --- | --- |
-| `id` | integer | not null, primary key | yes | 
-| `cart_id` | integer | not null, user cart belongs to | yes |
 | `album_id` | integer | album in the user's cart, unique | yes |
 | `created_at` | timestamp | --- | no | 
 | `updated_at` | timestamp | --- | no |
 * index on `cart_id`
-* `cart_id` references `carts`
+* `user_id` references `users`
 * index on `album_id`
 * `album_id` references `albums`
 
+### `Active Storage Attachments` 
+| Column Name | Data Type | Details | Index? | 
+| --- | --- | --- | --- |
+| `name` | string | not null | no | 
+| `record_type` | integer | not null | yes |
+| `record_id` | integer | not null | yes |
+| `created_at` | timestamp | --- | no | 
+* index on `blob_id`
+* `blob_id` references `Active Storage Blobs`
+* index on `record_type`
+* index on `record_id`
+* index on `name`
+
+### `Active Storage Blobs` 
+| Column Name | Data Type | Details | Index? | 
+| --- | --- | --- | --- |
+| `key` | string | not null | yes | 
+| `filename` | string | not null | no |
+| `content_type` | string | not null | no |
+| `metadata` | text | --- | no | 
+| `byte_size` | bigint | --- | no | 
+| `checksum` | string | --- | no | 
+| `created_at` | datetime | --- | no | 
+* index on `key`
